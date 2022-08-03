@@ -47,6 +47,8 @@ Information to help avoid false sharing on the CPU with OpenMP
 
 ## Operating Systems/Architectures this has been tested on
 
+Ubuntu 22.04 LTS x86_64
+
 Ubuntu 20.04.4 LTS x86_64
 
 AlmaLinux 8.4 (Electric Cheetah) x86_64
