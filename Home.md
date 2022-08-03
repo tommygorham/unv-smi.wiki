@@ -38,10 +38,15 @@ Using C++ preprocessor directives, API version macros, and shell commands for th
 * GPU Name                                    _(e.g., AMD Radeon™ RX 6000)_
 
 ## What additional information can be expected in the near future? 
+
 CPU Cache line size 
+
 GPU cores
+
 Information to help avoid false sharing on the CPU with OpenMP
 
 ## Operating Systems/Architectures this has been tested on
+
 Ubuntu 20.04.4 LTS x86_64
+
 AlmaLinux 8.4 (Electric Cheetah) x86_64
