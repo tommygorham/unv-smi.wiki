@@ -47,6 +47,10 @@ Information to help avoid false sharing on the CPU with OpenMP
 
 ## Operating Systems/Architectures this has been tested on
 
+CentOS
+
+Red Hat Enterprise Linux 
+
 Ubuntu 22.04 LTS x86_64
 
 Ubuntu 20.04.4 LTS x86_64
