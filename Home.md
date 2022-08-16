@@ -52,3 +52,9 @@ Ubuntu 22.04 LTS x86_64
 Ubuntu 20.04.4 LTS x86_64
 
 AlmaLinux 8.4 (Electric Cheetah) x86_64
+
+MacOS X Yosemite
+
+Windows 11 Pro
+ 
+Windows 10 
