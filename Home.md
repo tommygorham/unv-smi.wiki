@@ -1,12 +1,12 @@
 Welcome to the unv-smi wiki!
 
-## What is independent-smi?
-An attempt to standardize and automate an instantaneous, environment independent retrieval of essential information necessary for understanding, assessing, and achieving the most performance out of a given standalone machine or complex computer cluster. All you need is a C++ compiler. 
+## What is unv-smi?
+Universal System Management Interface is an attempt to standardize and automate an instantaneous, environment-independent retrieval of essential information necessary for understanding, assessing, and achieving the most performance out of a given standalone machine or complex computer cluster. All you need is a C++ compiler. 
 
 ## Who is this for? 
 Those that will benefit most from utilizing this program are:  
 * Those who do not have NVIDIA GPUs and can't run nvidia-smi to see their GPU(s)
-* Anyone unfamiliar with running terminal commands wanting to quickly view a snapshot of their machine hardware and software environment details
+* Anyone unfamiliar with running various, platform-specific terminal commands in order to try and find this information
 * Anyone wanting compare performance thresholds across machines or clusters
 * C++ Developers, System/Application Profilers, etc... 
 * Computer Cluster Administrators
@@ -27,11 +27,11 @@ Having an immediate report of your system's hardware and software information en
 
 ## How is this information reported? 
 Using C++ preprocessor directives, API version macros, and shell commands for the appropriate OS, a system report is generated and displayed in a user-friendly format upon running the executable. Currently, unv-smi reports the following: 
-* The C++ Standard your compiler is using     _(e.g., C++20) _
+* The C++ Standard your compiler is using     _(e.g., C++14) _
 * The OpenMP Version reported by the macro    _(e.g., OpenMP 4.5)_
 * Maximum OpenMP Threads Available            _(e.g., 8)_
-* GPU Programming Model for this System       _(e.g., HIP for AMD) _
-* Operating System Name                       _(e.g., Microsoft Windows 11)_
+* GPU Programming Model for this System       _(e.g., Rocm/Hip for AMD) _
+* Operating System Name                       _(e.g., Ubuntu Linux)_
 * CPU Architecture                            _(e.g., 64-bit)_
 * CPU Physical/Logical Cores                  _(e.g., 4,8)_
 * GPU Vendor                                  _(e.g., AMD)_
